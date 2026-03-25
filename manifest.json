@@ -15,6 +15,7 @@
         "js/showLegend.js",
         "js/drawGraph.js",
         "js/fetchFurther.js",
+        "js/getContentView.js",
         "js/showCommitsLoading.js",
         "js/getLocalToken.js",
         "js/addAuthorizationPrompt.js",
